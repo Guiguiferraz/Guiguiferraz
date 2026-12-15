@@ -15,7 +15,7 @@ Desenvolvedor full stack formado em Análise e Desenvolvimento de Sistemas, com 
 - 🏛️ Ex-estagiário de desenvolvimento no **Ministério da Defesa**: sistema de Diárias e Passagens e o **SAFIC**, integração que automatiza a troca de informações entre o SEI e o Taiga
 - 🚀 Freelancer desde 2024: e-commerce, sistemas de agendamento e gestão comercial, sites institucionais e um totem de autoatendimento com drive-thru
 - 🐧 Administro minha própria VPS Linux: deploy com Docker, domínios e manutenção em produção
-- 🧠 Estudando engenharia de software e engenharia de IA; entusiasta de redes neurais e machine learning, dos fundamentos (perceptron) aos modelos modernos
+- 🧠 Estudando engenharia de software, engenharia de IA, redes neurais e machine learning, com o livro *Inteligência Artificial* como base: dos fundamentos (perceptron) aos modelos modernos
 - 🔐 Interesse em cibersegurança
 
 ---
